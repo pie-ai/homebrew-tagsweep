@@ -3,17 +3,17 @@
 class Tagsweep < Formula
   desc "Delete old tags from a self-hosted Docker registry"
   homepage "https://github.com/pie-ai/tagsweep"
-  version "0.2.0"
+  version "0.3.0"
   license any_of: ["MIT", "Apache-2.0"]
 
   on_macos do
     on_arm do
       url "https://github.com/pie-ai/tagsweep/releases/download/v#{version}/tagsweep-aarch64-apple-darwin.tar.gz"
-      sha256 "1d6a255c219d7b4a8b6d04e5db1c5f72fbfe51b34e3555aaa013b7db865a8849"
+      sha256 "a87ad55705726bc1068b594199b839672649ab56831f6f955abcab3bce8d0284"
     end
     on_intel do
       url "https://github.com/pie-ai/tagsweep/releases/download/v#{version}/tagsweep-x86_64-apple-darwin.tar.gz"
-      sha256 "9c917e9bfa3d868aa8e6e905a67eb4060bde626ce324fc1081f779e45454bbbc"
+      sha256 "8933a127464071b18786f4f7cee96ae2039434c591576321f76f3d9ce1531bd2"
     end
   end
 
@@ -22,11 +22,11 @@ class Tagsweep < Formula
   on_linux do
     on_arm do
       url "https://github.com/pie-ai/tagsweep/releases/download/v#{version}/tagsweep-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2563e6659734f70ee7bc82831f012ab2a45726f1642e8f606ddd0daa1015c6f1"
+      sha256 "6a496ad44df1e5bf0078e2f2b77a1fcb9c07a0e77a50168132a570bca871874e"
     end
     on_intel do
       url "https://github.com/pie-ai/tagsweep/releases/download/v#{version}/tagsweep-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1a3875f0c2ce572181a5dbbab951fab4d9e0eaf580d122c67c239e813261072c"
+      sha256 "24a8f082e8ab15989ca34c07f51a8da5f1ec280e36b85e7c78b23e0e52d65132"
     end
   end
 
